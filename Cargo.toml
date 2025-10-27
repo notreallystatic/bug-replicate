@@ -1,0 +1,14 @@
+[package]
+name = "bug_replicate"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+arrow = "56.0.0"
+arrow-schema = "56.0.0"
+datafusion = "50.0.3"
+futures = "0.3.31"
+geo-types = "0.7.17"
+geoarrow-array = "0.6.1"
+geoarrow-schema = "0.6.1"
+geodatafusion = "0.1.0"
